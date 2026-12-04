@@ -1,0 +1,9 @@
+# /For You Event Planners (SMC-Pvt. Ltd)/
+
+Canonical Origin: https://haseeb-demo.github.io/for-you-event-planners-smc-pvt-ltd
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/for-you-event-planners-smc-pvt-ltd/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/for-you-event-planners-smc-pvt-ltd/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/for-you-event-planners-smc-pvt-ltd/robots.txt): Crawler rules and permissions.
